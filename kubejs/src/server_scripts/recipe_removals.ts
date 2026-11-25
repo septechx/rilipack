@@ -12,8 +12,13 @@ const REMOVALS = {
     "crafting/capacitor_lv",
     "crafting/capacitor_mv",
     "crafting/capacitor_hv",
+    "crafting/raw_hammercrushing_aluminum",
     "blueprint/component_steel",
     "blueprint/component_iron",
+    "arcfurnace/raw_ore_aluminum",
+    "arcfurnace/raw_block_aluminum",
+    "crusher/raw_ore_aluminum",
+    "crusher/raw_block_aluminum",
   ],
   tfmg: [
     "industrial_blasting/steel",
@@ -28,6 +33,8 @@ const REMOVALS = {
     "crafting/kinetics/cast_iron_chemical_vat",
     "sequenced_assembly/heavy_plate",
     "sequenced_assembly/steel_mechanism",
+    "pressing/synthetic_leather",
+    "synthetic_string_from_ingots_rubber_stonecutting",
   ],
   jaopca: [
     "create.material_to_plate.plastic",
@@ -35,7 +42,7 @@ const REMOVALS = {
     "immersiveengineering.material_to_plate.plastic",
     "storage_blocks.to_material.obsidian",
   ],
-  minecraft: ["enchanting_table"],
+  minecraft: ["enchanting_table", "netherite_ingot"],
   quark: ["automation/crafting/obsidian_pressure_plate"],
   cyclic: ["disenchanter"],
   brewinandchewin: ["emptying/create/honey_bottle"],
@@ -46,14 +53,27 @@ const REMOVALS = {
     "compat/create/printed_engineering",
     "compat/create/printed_logic",
   ],
+  xycraft_world: ["blasting/aluminum", "smelting/aluminum"],
   laserio: ["logic_chip"],
   createdieselgenerators: ["compression_molding/blaze_rod"],
-  enderio: ["smelting/laserio/logic_chip"],
+  enderio: [
+    "smelting/laserio/logic_chip",
+    "smelting/xycraft_world/smelting/aluminum",
+  ],
   hostilenetworks: [
     "sim_chamber",
     "loot_fabricator",
     "framework",
     "prediction_matrix",
+  ],
+  occultism: [
+    "crushing/aluminum_dust_from_raw",
+    "crushing/aluminum_dust_from_raw_block",
+  ],
+  create: [
+    "crushing/raw_aluminum",
+    "crushing/raw_aluminum_block",
+    "crushing/aluminum_ore",
   ],
 };
 

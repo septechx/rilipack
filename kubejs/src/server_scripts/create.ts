@@ -5,11 +5,6 @@ ServerEvents.recipes((e) => {
   const sequencedAssembly = __sequencedAssembly(c);
 
   c.mixing(
-    ["minecraft:obsidian"],
-    [Fluid.of("minecraft:water", 1000), Fluid.of("minecraft:lava", 1000)],
-  );
-
-  c.mixing(
     [Fluid.of("tfmg:liquid_silicon", 48)],
     ["#forge:gems/quartz"],
   ).superheated();
@@ -45,7 +40,19 @@ ServerEvents.recipes((e) => {
     "minecraft:blaze_rod",
   );
 
+  c.crushing(
+    [
+      Item.of("tfmg:bauxite_powder", 1),
+      Item.of("tfmg:bauxite_powder", 1).withChance(0.5),
+    ],
+    "#forge:raw_materials/aluminum",
+  );
+
   c.pressing(["quark:obsidian_pressure_plate"], "minecraft:obsidian");
+
+  c.pressing(["rubberworks:rubber_sheet"], "#forge:ingots/rubber");
+
+  c.pressing(["tfmg:synthetic_leather"], "rubberworks:rubber_sheet");
 
   c.mechanical_crafting(
     "minecraft:enchanting_table",

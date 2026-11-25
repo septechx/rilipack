@@ -61,6 +61,36 @@ ServerEvents.recipes((e) => {
     "tfmg:steel_pipe",
   );
 
+  e.replaceInput(
+    { id: "create_enchantment_industry:crafting/printer" },
+    "minecraft:dried_kelp",
+    "rubberworks:rubber_sheet",
+  );
+
+  e.replaceInput(
+    { id: "createdieselgenerators:crafting/pumpjack_head" },
+    "minecraft:dried_kelp",
+    "rubberworks:rubber_sheet",
+  );
+
+  e.replaceInput(
+    { id: "createdieselgenerators:mechanical_crafting/chemcial_sprayer" },
+    "minecraft:dried_kelp",
+    "rubberworks:rubber_sheet",
+  );
+
+  e.replaceInput(
+    { id: "tfmg:crafting/kinetics/concrete_hose" },
+    "minecraft:dried_kelp_block",
+    "rubberworks:rubber_block",
+  );
+
+  e.replaceInput(
+    { id: "xycraft_machines:shaped/extractor" },
+    "#forge:ingots/aluminum",
+    "#forge:ingots/brass",
+  );
+
   replaceInput("actuallyadditions:rice", "#forge:crops/rice");
   replaceInput("tfmg:hardened_planks", "#forge:treated_wood");
   replaceInput("cyclic:biomass", "#forge:fuels/bio");
@@ -204,6 +234,11 @@ ServerEvents.recipes((e) => {
     D: "minecraft:diamond",
     R: "#forge:rods/electrum",
   });
+
+  e.stonecutting(
+    Item.of("tfmg:synthetic_string", 4),
+    "rubberworks:rubber_sheet",
+  );
 });
 
 function __replaceInput(e: ServerEvents.RecipeEvent) {

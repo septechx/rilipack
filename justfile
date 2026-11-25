@@ -42,7 +42,7 @@ clean: clean-ts clean-out clean-mods
 add mod:
   packwiz curseforge add {{mod}}
 
-reload: build
+reload: kubejs
   if [ -z "$INSTANCE_PATH" ]; then echo "Please set the INSTANCE_PATH environment variable in .env to the path of your instance"; exit 1; fi
 
   echo "\nReloading instance at $INSTANCE_PATH"

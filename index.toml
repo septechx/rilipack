@@ -131,6 +131,10 @@ file = "kubejs/assets/mm/models/block/blast_forge_vent.json"
 hash = "47a64508c4a406b5af80be001213aa03c5526f23699109b774e687532c64c755"
 
 [[files]]
+file = "kubejs/assets/tfmg/lang/en_us.json"
+hash = "4306638392ae9140875e7733cbd22445dd4eb178a4f98cb430b8b9898e5e0fa8"
+
+[[files]]
 file = "kubejs/client_scripts/client.js"
 hash = "db302df2bf02d2f814c9286095e38ab7e6042a9da5ae8a3a67b013197776ba89"
 
@@ -172,11 +176,11 @@ hash = "86000cfbacde12b023c96bbba52a75b224c44b3bf826d02b078573e7b69e0aae"
 
 [[files]]
 file = "kubejs/server_scripts/crafting.js"
-hash = "2147812108fe1b98966dec91bbf03bc51733e3efeff5a0d68546dc6d60269667"
+hash = "6845d357a4291d881afc0e5fd90f2e1e00b75efb80b9f0e1942c500e0799103d"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "02522222efafe2f050f19d7c8026f08104f61d6154e915f78e0ddfe48b72110f"
+hash = "b32d1170565e474957c252df1f26c5895b7287bc05461c6216ffcf94f820e7af"
 
 [[files]]
 file = "kubejs/server_scripts/immersiveengineering.js"
@@ -188,7 +192,7 @@ hash = "a5978ba733275680c5db896ad54b9918c4855bd5705453e8b3c5df281b8b7f7d"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_removals.js"
-hash = "1d88213c2e37cd9e04009d50b6b86b8bfc78225081e23540775131ca7a89de03"
+hash = "0126f2c01847dfa3dc11b4c182bbb7b3e62929ec35c2956cce112446ded79a5d"
 
 [[files]]
 file = "kubejs/server_scripts/server.js"
@@ -545,6 +549,11 @@ metafile = true
 [[files]]
 file = "mods/create-numismatics-utils.pw.toml"
 hash = "a991f6a55e84cbacd4b78ff07a71bfef264d8b2e25e657b6c08873a4af72772b"
+metafile = true
+
+[[files]]
+file = "mods/create-rubberworks.pw.toml"
+hash = "ec4646234145335868b6158369b97f5d072cdb0c10d9b9903ee7abb1f75dfcd6"
 metafile = true
 
 [[files]]
@@ -1259,7 +1268,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.2.1.jar"
-hash = "95c66e77fb0317b7d597e61215ef60cf1b27baeb038d4ea6c037929e99f4db47"
+hash = "47a8729dbb833bf3b10a6361dd0201e3291f2ebc70a00d7338d7996f0b584580"
 
 [[files]]
 file = "mods/searchables.pw.toml"

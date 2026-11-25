@@ -307,6 +307,7 @@ declare namespace ServerEvents {
     shapeless(result: ItemLike, ingredients: ItemLike[]): void;
     remove(filter: RecipeFilter): void;
     custom(recipe: Object): void;
+    stonecutting(result: ItemLike, input: ItemLike): void;
   };
   /**
    * Server
