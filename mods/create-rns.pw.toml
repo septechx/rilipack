@@ -1,0 +1,13 @@
+name = "Create: Rock & Stone"
+filename = "create_rns-1.3.1-1.20.1-6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dedd2d929a80daab3deb6ddbda466bfd0954e590"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8729953
+project-id = 1370563

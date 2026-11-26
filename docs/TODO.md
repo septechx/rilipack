@@ -23,9 +23,6 @@
 - [ ] Silicon boule doping with glowstone
 - [ ] Infinte Oil in other planets (https://github.com/george8188625/Create-Diesel-Generators/wiki/KubeJS-Compat)
 - [ ] Hotbar only keepinventory
-- [x] rollup mods into coremod
-- [x] Make coremod not have it's own repo
-- [ ] Disable sieves
 - [ ] Add `https://www.curseforge.com/minecraft/mc-mods/fishing-overhaul` or `https://www.curseforge.com/minecraft/mc-mods/stardew-fishing`
 - [ ] Get rid of create water wheels, remember sails are easy with industrial hempt whatever it's called from IE
 - [ ] Some important item that first needs to be crafted in a complicated and expensive way and then can be used to easierly and cheaperly make more of it

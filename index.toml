@@ -167,6 +167,518 @@ file = "kubejs/data/tfmg/recipes/distillation/crude_oil_no_naphtha.json"
 hash = "5e5b93678d5f2845d251e621912518c2cd9b1096140fd370b8cd89786e73b54a"
 
 [[files]]
+file = "kubejs/probe/cache/cachedForgeEvents.json"
+hash = "492fedd151d1ad4f001810fef7230b980c3a5163782515db6fbc3b98f1c90e59"
+
+[[files]]
+file = "kubejs/probe/cache/cachedJava.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "kubejs/probe/cache/docs/dynamicjs.json"
+hash = "71f12ab6d05a72e8c58748b232ed57ab955f5f337070cff27002ad26a3f58b3a"
+
+[[files]]
+file = "kubejs/probe/cache/docs/events.json"
+hash = "578aee5d392e6da1a4b12d91bd075d1b824d9fba6ee98f07b49e28f00d8c0dfd"
+
+[[files]]
+file = "kubejs/probe/cache/docs/kubejs.json"
+hash = "3db4ef01ff3999f14b21c7ff42346884f5de71a2569001c52ef4773b2ea593ab"
+
+[[files]]
+file = "kubejs/probe/cache/docs/kubejs_recipes.json"
+hash = "0ab68fcd509638e3735063b6490c32261c40289eed123cc8a6e977f951e38151"
+
+[[files]]
+file = "kubejs/probe/cache/docs/morejs.json"
+hash = "3b6076d8ff5ab4dcc2086e27691d7e3b8abfccdf7be23f890cdb28b23d50e779"
+
+[[files]]
+file = "kubejs/probe/cache/docs/probe.json"
+hash = "eabf3964c5cf77d0f31b58cd091776631bf5800ffcca1be6c4c4cd8d14cfbf83"
+
+[[files]]
+file = "kubejs/probe/cache/docs/registry.json"
+hash = "c76e8fdae5ab850f764c8d069258a5b2a0611f4b691ac563829dd1af7157f2d8"
+
+[[files]]
+file = "kubejs/probe/cache/docs/types.json"
+hash = "01421362d4ee8c607708669ffb084303e9b9921a15fbe35090b277da7a8e587d"
+
+[[files]]
+file = "kubejs/probe/cache/modHash.txt"
+hash = "25622b23dd928e61baadb41ba1a2b9f293df5f59db526a33a575f77258e7623f"
+
+[[files]]
+file = "kubejs/probe/generated/constants.d.ts"
+hash = "ce97b970c2ccbb97906ecb22a385eb6bb54ae71cc2e64c84469368a5fb1c2f35"
+
+[[files]]
+file = "kubejs/probe/generated/events.d.ts"
+hash = "472dac4f6e0e3f6cfd892f4eb54ff09e05c7d05f5fe0cc4d03829cd912e5c6bc"
+
+[[files]]
+file = "kubejs/probe/generated/globals.d.ts"
+hash = "68a307c67b30b232629a90d2c4cce0af5f0b129480e6bb20d27a273cdd500b8c"
+
+[[files]]
+file = "kubejs/probe/generated/internals/index.d.ts"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_0.d.ts"
+hash = "e85b38c7c2d90013692a31901d248df0f8a7f43de8e6b332c61c205d3679ebee"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_1.d.ts"
+hash = "47174b55fb1f04970c435b89f4e81a414bd620bcc922f6bff8d379018af420a6"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_10.d.ts"
+hash = "f5f9b7cbcc54baf0642627f8acf3dffd2c46ca2f52369671e02a322bf8747a2f"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_100.d.ts"
+hash = "ce0ac51657df1e44144cfa38e51b02a00d609b24ed0aa51e9219ad2bc82ac49a"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_101.d.ts"
+hash = "d84b043054cc2f7d5b625bc9bbc04b6ef1a35ebd78c88a73a394362258678053"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_102.d.ts"
+hash = "600da97feb67e805c4d3e72ad17bebeac39b79ac613ed94339d7ad46721f0a5a"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_103.d.ts"
+hash = "e60bbe55337d487543549c906b378d9470de76fea01dea19e870b6d8da9b71d5"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_104.d.ts"
+hash = "3c760c92ca319ad262faf75f85512954e7e236a90743920d38c9dfc718d4fa01"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_105.d.ts"
+hash = "fb13f5b86f09e0693cd81f2930306e48d0f1073f5383a717fc0b4a4f54d79cac"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_106.d.ts"
+hash = "bbcbe5e09ddab80e2969fb487f2100b2989a07033f6829ac021854f66fc537d3"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_107.d.ts"
+hash = "b6ecb4fc0b891eea8738fcdf853d6a4b011fbdd55dbb49cc3b4b1700e1e9e275"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_108.d.ts"
+hash = "17140aa6f0b6e212a0066740fecd517d24d2fb3b189f2a4ba87106aa6dc13ab7"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_11.d.ts"
+hash = "0de0d9a5cff85437c4bfb54111695caf815d848cad75313dec37a025a5cfe712"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_12.d.ts"
+hash = "554723f40c4d6192122d833c3b38283ceca627fefa6435fc06d9ff5ed7a50d23"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_13.d.ts"
+hash = "e8f82fdf624b7b11c9b88e99e81fffc1f63801bb087ab66f6323bc1aee7eb9f3"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_14.d.ts"
+hash = "5eb462358af7c2348a2cb9149f99c901291b1b563f374ba610e4a083a517bd6d"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_15.d.ts"
+hash = "f57a3c8f626ecd415828865240c33b1f6b85d5fbe525624460209245e576f669"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_16.d.ts"
+hash = "04c44fc75483e25f3962835c6c824e71890aa4023851d974ad70b4a6ad8998b9"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_17.d.ts"
+hash = "f0296e6574047b38797898abe0b826b26cf743cdc7cb7b95f2f2b08dff6e6cf6"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_18.d.ts"
+hash = "fd8c423ea8a6edf38b3d07567d8e04bd40e5d76e86d3f912ba79f22e611f592a"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_19.d.ts"
+hash = "e2c23de850a34d96a7c43960cf9ee986bdb0820a5f32903d990bfed30f431512"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_2.d.ts"
+hash = "61972db18428b61e0ec30db77433674a39e507d48245da802f3694a070c393d0"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_20.d.ts"
+hash = "ed208dc9e732c5794e14af03d9a8e17e066786e57e2faec4374a7477a6ca8b46"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_21.d.ts"
+hash = "05a5bef63ebc41270002d66e3dcd8715e20e8ce9ca25771c70d3822714ef718c"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_22.d.ts"
+hash = "c03c0aa1c4babcfe8117aaab65854925f81004ff76acd8d7dd261b77b7b6da45"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_23.d.ts"
+hash = "e497bbf341cd286886f7fc6aa7dbdf97bd29e6cf2b649f9a91039e9d10996495"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_24.d.ts"
+hash = "fe6e20dadd9513c99485bee0f99ed0d38ae7201fe737bf5d8c27d775539426e0"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_25.d.ts"
+hash = "768ef8dd9f1c0bee9c3d4ebb6f17d0d6129bb9d2c49ec73ca49bc6319b94ea74"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_26.d.ts"
+hash = "f7c82c5a323a27429574fe3d5bb31322b97501ef1a2f45175948e88dc681bebc"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_27.d.ts"
+hash = "10ba851e081fcc5cad8f2f32476bc075eaedc8141984303e2eb91b899b10f834"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_28.d.ts"
+hash = "4ad35464933bf1ccfe33abc6ceac7f997b4afe7d458fef7ecba443595353b1c3"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_29.d.ts"
+hash = "0b3867ab2736935bab141ba8aea6acd54908a90dc1aef37e63dbf49cf8172671"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_3.d.ts"
+hash = "9e5fe15117f12a30eb39e0b7bb7c9b90be8e79ba81a9595f31d6f633e0b87be3"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_30.d.ts"
+hash = "e2d1f87df83b1d2245bcd91f3b905edc8bae61b50122c7ca14e348db9888facf"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_31.d.ts"
+hash = "62a65494633ed5e39f199a7d7ff66a8abbec3ec548caa836a076ce4e62cc7866"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_32.d.ts"
+hash = "73bdd52fb4edfe15127df91e01091645494407c410ee4e7f7d167936c9074f10"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_33.d.ts"
+hash = "64fc1247bc8dd89b6c243577c81a207a28cfad8e51f911e06a1bdaf9219a708c"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_34.d.ts"
+hash = "435cbfe7f65fa82e3efdf3962f2c38b22632c0fa1d93248fc5d9bd57f369818f"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_35.d.ts"
+hash = "89c1230da74d342d4c0fdf6761572c861b7cb5dd47c3ff9e7295c08a37e9d235"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_36.d.ts"
+hash = "e97e2f91b7cab8b1d174acbaf5ceddddeb5c4c95484d59a0548037e9a03f91a4"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_37.d.ts"
+hash = "ae8e0faa82fdb50f451dbe12e38776a88bcefd3280a8dd2c4954bfe744d7c486"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_38.d.ts"
+hash = "57738ba9760ea1b22d43d35bf533750271a6f0fcf7f43cc9b2a64fc1fd980360"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_39.d.ts"
+hash = "ecc3d35cdd5a655ee8009319b468447335cacb24732b32e81709de0d7b720a6b"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_4.d.ts"
+hash = "44fccd7819fe0c3fe2024b69d671290c958e0d984c2b9275ca0b3c0e471a74fe"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_40.d.ts"
+hash = "a55fc32fe37f00a7ea31b0abe2dcc0dd829f5d71c8235be848bd46fe326d34d7"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_41.d.ts"
+hash = "7d3a1d279f4b21d01990607c0a0bc7806bb27499aae86f49c61484f43257b092"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_42.d.ts"
+hash = "2fb4c9c0c28f1d5a0c1f22580f82345a7029c6829d43d1c2f423e45999d5ed37"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_43.d.ts"
+hash = "b175ad7fce6d80fcff0dea98ca92a32acafb6d263e3e3072ee5bd38d19bea38e"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_44.d.ts"
+hash = "6e2a963bf65b591ac4eb53c460975027f7e99a8315efef65a3fd6de67cb73461"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_45.d.ts"
+hash = "cdb39f7efd767d979742b38d7037d8d58ce4c0263421a0b144935ae23f8a1fe5"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_46.d.ts"
+hash = "9905cb0adeb27e5fa090293fbba0da824943724f6513d7223935833cbd3c85fa"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_47.d.ts"
+hash = "faf479db8ad46edb3e03ddd94011f931f26848bf85b03451dae5f11d3ac8a3f6"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_48.d.ts"
+hash = "ba420a131a6648be74a1c4273aa9bb63af29196d5fe9dfbd82ecb5b1d1a03d87"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_49.d.ts"
+hash = "08537c0b84f8c89968231aadce4c73e26410fe9d2c7071bbba3142156692108e"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_5.d.ts"
+hash = "738de67931986d2047f3396482abe27f67d4bf8e08613c8a86aebf44e3eafe15"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_50.d.ts"
+hash = "3bc34fa91c23d9b70a9ee05a2b2c9fae12139529a230b7fb78da8d98daac5612"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_51.d.ts"
+hash = "59c06d082b64072d285fe15ca2629e6f6ecc0f92e7a285dfca19027b8003a4b2"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_52.d.ts"
+hash = "c97be8967979164d33054c53f1194e3c1e6e7a35f9be49415b8f603603d41702"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_53.d.ts"
+hash = "5da1828992ff5437c590c391b4e0c1c5dc24aae13cd3ddae0d21f8c5740ab803"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_54.d.ts"
+hash = "7da4b5628cd49167cd46fb3a26b12cadfb70f0aecea728d1757e1b1c250dff9f"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_55.d.ts"
+hash = "7724ca196e354e456922b4f6f3c9e8edc22f3548c91dd1d849e2bbb956398b02"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_56.d.ts"
+hash = "cee865e56d98d42eb1e8bc17635b1947a59f58c625c258735d23c2b21b7e318d"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_57.d.ts"
+hash = "94d23787bc1b4e89fe0af3d6c6a560f9c2214894ed14d27ab4bfca60f112a58f"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_58.d.ts"
+hash = "dece8d47879b4cfcadcc3e8ba82143d93ae7743803533fe341bf55e3418510ac"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_59.d.ts"
+hash = "1772de34c4b17bcf22a0834a490e6ddf37eeae50f92a65409cecb1b61d3fc549"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_6.d.ts"
+hash = "f0dc67f9b926e9777ec64d44f785ac3be12fa01a6c14c9b7c8a6a4b914233452"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_60.d.ts"
+hash = "6299409806d165db4dfa5c0b944f24ae08dfd0cd0ca35a6b965b1b1e3ccdaa0b"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_61.d.ts"
+hash = "1b305bad108bdbc198bdcc762de76907670ea73eeec5dde3e72d680b67e0088e"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_62.d.ts"
+hash = "00dfd95488a12eaf605d0508218e80629cf016386d9d6305e53266a895e7ac8b"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_63.d.ts"
+hash = "3cf99ff51cc0247f8ea21e306a96c4b6a531202f97c604314d1bf8c1aaa276ee"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_64.d.ts"
+hash = "564be364e88b759a8dea2d0ff5074e8ea4887a5116f16c627bff4aed8530865b"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_65.d.ts"
+hash = "8c37e53d620cc1ff4cb303dc703b4e37278f9d49e133a6ada176fb3630231987"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_66.d.ts"
+hash = "19610221a49ffd23be1ee51d43be780ad4d16708704514b90dbf1b90aae639bd"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_67.d.ts"
+hash = "2654a4a82c93b2654ddf6998b5b6cb668aee9577f56bdf24833a6272184aae39"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_68.d.ts"
+hash = "f496fdb15853c229dc7d028b02bc4c58cd1eccccbc981a1751838119b6dc88db"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_69.d.ts"
+hash = "eb8429a9de691eefc74b1eb6d0d801930d6aaf4f9f888a4778dd080cab9477c5"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_7.d.ts"
+hash = "586ae2f87aaefbe3d53ec139f1e4d6ce12a3ceff70ad5c62f1ccf380522c662f"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_70.d.ts"
+hash = "5a6b13835631bb1a0d1a40a4a64e2315ff1c1a6a37453dc7abda1885874023f0"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_71.d.ts"
+hash = "2f4ec541743c82501cebc8284aeaf6362dc5067165b5465f3965a662b22d656c"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_72.d.ts"
+hash = "e36bd7336d647a69cabe1df37395e09b174b611404eff320678d6cf245258056"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_73.d.ts"
+hash = "b5c7056c20501cfa7cc624cc8bc62ec9c03d7d77a8c6c66541d56b6431cac9ec"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_74.d.ts"
+hash = "a57a2bfdcb0377ff8a2d453962930b5a387356a9bd4fc961f95f2b2c05ce3895"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_75.d.ts"
+hash = "cbe5bec114c7dfb2db7295ead538adf8433aea83e2eb3fab20655cb6e46d462b"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_76.d.ts"
+hash = "114db59ab24de6414fd081852ce0ce7411b7c98651732028a14d5b2f0e9229ab"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_77.d.ts"
+hash = "024790ef68a5c6f6ce22119c50a59f5bf69adde02fc4318463536f880241ad2b"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_78.d.ts"
+hash = "2ecf5ca8ef1b524ad5365cb214d9aab534ae1b4172e5e419fd32f5d8e82ff2e4"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_79.d.ts"
+hash = "fcaf13b090c3f0ea4b389ecb1abf52f0eebf79f7d38fa6313e427551d8ae2e14"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_8.d.ts"
+hash = "6938c75310defe4a98fb60868feaac4b7021c13f29a133ebacf396885b5f1bd7"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_80.d.ts"
+hash = "669373ffd212157d17f9a8cc346357bd940293f32db37a725f322e5250fbc287"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_81.d.ts"
+hash = "c1683f6f8b4415626f902d907c9d0dc6965e5293c3df42978c6bc6d9a7cbeb86"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_82.d.ts"
+hash = "1279d428bb9bbc2602954dbbcc0c4f055577f4a92ef230952089313843e24dc2"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_83.d.ts"
+hash = "d145fe440992f2d336d620a03c3871d97e9f8da4ee3340f632ea96f6005ca57a"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_84.d.ts"
+hash = "0c8531675bd31760ba1e6c97f8271756cab21fb8ae6f9381cb137a54b47e9536"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_85.d.ts"
+hash = "a731d60aa3d9ebd9b67b16f356a216e362635062146a5a198497d9c221df916a"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_86.d.ts"
+hash = "b16d8734c9da05c3ce4cdc2f3cafe4b76af592d08b70ccba945379fa8e7a0669"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_87.d.ts"
+hash = "c16f599b7f22b1628d8378d7d264348337992681904d0187c1d2bdba9157f925"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_88.d.ts"
+hash = "ccef12bcfc9f9ff5e025df4313aa39f89d2d5969c4df1dff4a820dd6c4679a07"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_89.d.ts"
+hash = "5c072d87e819fa2e744207e2e7929a59e71abae0e10dd9b48a113aad0691a6bb"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_9.d.ts"
+hash = "1f648e7ad02322ddb975aef1ed367fd64a59552271576638479b92e7c3017c17"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_90.d.ts"
+hash = "0e037ab6ca72958a44f4bf0c130c785d9852b35c331095d4880ef2cf7b5ce3e4"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_91.d.ts"
+hash = "3d00f0a19354799fcd09101e8ef0d8280bc9fcc674e7c6bbb4a1e5b03199fcaf"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_92.d.ts"
+hash = "ba051b72c5d2958d21c9203cf1b870b0d81614f3be89ac9c5fca340ab074d8d5"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_93.d.ts"
+hash = "42f3e1cde8cc01f68fcc13b1fb6892bfd0b48883db469e0af994e1f6e1bb036d"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_94.d.ts"
+hash = "cf8081d2ddf34c40f6ed0e8a7278daaa84f6c1c60789abdc0ecdc52716204104"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_95.d.ts"
+hash = "4dfed5cf21803eef4bf9c371a4a7294db0f65ee2fe1e513d8ed3c4d1bf15a171"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_96.d.ts"
+hash = "92cbbaeabc3ab22f95fdca31b249724da42f2bb845f3920982c6b09099a43e85"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_97.d.ts"
+hash = "135f4861e819d62205628692a6a82b01fbc3191ecd0634113524b8efaed8f08d"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_98.d.ts"
+hash = "e4d79c37f8ed449b4c4fa610cc40181761097780082bc424604f725c697d7ccf"
+
+[[files]]
+file = "kubejs/probe/generated/internals/internal_99.d.ts"
+hash = "3feac6fde9806251e754138ae433c4e89e863133437e0a81059ee1679a47b5a6"
+
+[[files]]
+file = "kubejs/probe/generated/names.d.ts"
+hash = "5a1e951d31fb8c72ef848c8ab6bc1f9422352cf201beeabf16fdb9f2fd1a8428"
+
+[[files]]
+file = "kubejs/probe/generated/raw.d.ts"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "kubejs/probe/generated/registries.d.ts"
+hash = "1cfa92e0492c633e9d286f6c89a33d2c4058c19c7aede8b13f7b406a0b187957"
+
+[[files]]
+file = "kubejs/probe/generated/tag_events.d.ts"
+hash = "4a835a6b9c52bd1abefc7d532f17a7346b85265e58a13427ae16f229455b4f92"
+
+[[files]]
 file = "kubejs/server_scripts/compat/diesel_gen_fuels.js"
 hash = "3daeb678e40090f8d7aabc7202056f4d858f3b9c48a452501ed0732ffd294611"
 
@@ -221,6 +733,10 @@ hash = "f1e677a353153b85bdcf402ccc5158837e20399590d2b17d28dfd486c50bd42b"
 [[files]]
 file = "kubejs/startup_scripts/multiblocks.js"
 hash = "17639ec1954f2c7528b7b398ad72081a72d1a4fda3510b4cb7676604f22f6d9f"
+
+[[files]]
+file = "kubejs/startup_scripts/ore_deposits.js"
+hash = "d3676d9dbe9d8c7e21ccbdaeb32132a47dc66541484c2790155c288f3bc7e899"
 
 [[files]]
 file = "kubejs/startup_scripts/startup.js"
@@ -552,13 +1068,13 @@ hash = "a991f6a55e84cbacd4b78ff07a71bfef264d8b2e25e657b6c08873a4af72772b"
 metafile = true
 
 [[files]]
-file = "mods/create-rubberworks.pw.toml"
-hash = "ec4646234145335868b6158369b97f5d072cdb0c10d9b9903ee7abb1f75dfcd6"
+file = "mods/create-rns.pw.toml"
+hash = "bad5846e1af890aa181c24ef87879fe445b12d9d5ccab53e160df517e243757d"
 metafile = true
 
 [[files]]
-file = "mods/create-sifting.pw.toml"
-hash = "b95299df066ec3ea77285488bcf6d64ad1c4ac8f7763c22763f236700e3a4d9f"
+file = "mods/create-rubberworks.pw.toml"
+hash = "ec4646234145335868b6158369b97f5d072cdb0c10d9b9903ee7abb1f75dfcd6"
 metafile = true
 
 [[files]]
@@ -898,7 +1414,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs.pw.toml"
-hash = "873d23ad2ce05e3e92a05e011f3f9a375a745a4ca6ed4c9fffb0518fc8255bf7"
+hash = "ed086cdfde6ba4bb175468a76f3df3b9517aea3fe95b09bed0f1fa70f7caeb6a"
 metafile = true
 
 [[files]]
@@ -1268,7 +1784,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.2.1.jar"
-hash = "47a8729dbb833bf3b10a6361dd0201e3291f2ebc70a00d7338d7996f0b584580"
+hash = "352ef35faa068529182d2211d31ceb6854765b5acee5364fe9a6a6eb08228478"
 
 [[files]]
 file = "mods/searchables.pw.toml"

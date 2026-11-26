@@ -207,6 +207,22 @@ declare namespace StartupEvents {
     type: "fluid",
     callback: (e: FluidRegistryEvent) => void,
   ): void;
+
+  type RnsDepositDim = {
+    deposit(id: string, enableWorldgen: boolean): RnsDepositDim;
+    spacing(avgDistanceInChunks: number): RnsDepositDim;
+    separation(minDistanceInChunks: number): RnsDepositDim;
+  };
+  type RnsDepositEvent = {
+    overworld(): RnsDepositDim;
+    nether(): RnsDepositDim;
+  };
+  /*
+   * Startup
+   */
+  export function rnsEnableDeposits(
+    callback: (e: RnsDepositEvent) => void,
+  ): void;
 }
 
 declare namespace ServerEvents {
