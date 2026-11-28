@@ -5,7 +5,7 @@ ServerEvents.recipes((e) => {
   const sequencedAssembly = __sequencedAssembly(c);
 
   c.mixing(
-    [Fluid.of("tfmg:liquid_silicon", 48)],
+    [Fluid.of("tfmg:liquid_silicon", 30)],
     ["#forge:gems/quartz"],
   ).superheated();
 
@@ -18,7 +18,7 @@ ServerEvents.recipes((e) => {
   );
 
   c.mixing(
-    [Fluid.of("kubejs:molten_obsidian_silicon_alloy", 144)],
+    [Fluid.of("kubejs:molten_obsidian_silicon_alloy", 180)],
     ["minecraft:obsidian", "#forge:ingots/silicon"],
   ).superheated();
 
@@ -150,12 +150,15 @@ ServerEvents.recipes((e) => {
   );
 
   ctfmg.casting(
-    Fluid.of("kubejs:molten_obsidian_silicon_alloy", 144),
+    Fluid.of("kubejs:molten_obsidian_silicon_alloy", 90),
     "cyclic:gem_obsidian",
     300,
   );
 
   ctfmg.casting(Fluid.of("create:honey", 250), "minecraft:honeycomb", 50);
+
+  ctfmg.casting(Fluid.of("tfmg:liquid_silicon", 90), "tfmg:silicon_ingot", 200);
+  ctfmg.casting(Fluid.of("tfmg:liquid_concrete", 90), "tfmg:cinderblock", 50);
 });
 
 function __sequencedAssembly(event: ServerEvents.CreateRecipesAPI) {

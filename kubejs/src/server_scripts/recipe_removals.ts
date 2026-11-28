@@ -15,10 +15,13 @@ const REMOVALS = {
     "crafting/raw_hammercrushing_aluminum",
     "blueprint/component_steel",
     "blueprint/component_iron",
+    "arcfurnace/ore_aluminum",
     "arcfurnace/raw_ore_aluminum",
     "arcfurnace/raw_block_aluminum",
     "crusher/raw_ore_aluminum",
     "crusher/raw_block_aluminum",
+    "smelting/ingot_aluminum",
+    "smelting/ingot_aluminum_from_blasting",
   ],
   tfmg: [
     "industrial_blasting/steel",
@@ -34,6 +37,9 @@ const REMOVALS = {
     "sequenced_assembly/heavy_plate",
     "sequenced_assembly/steel_mechanism",
     "pressing/synthetic_leather",
+    "casting/steel",
+    "casting/silicon",
+    "casting/cinderblock",
     "synthetic_string_from_ingots_rubber_stonecutting",
   ],
   jaopca: [
@@ -59,6 +65,7 @@ const REMOVALS = {
   enderio: [
     "smelting/laserio/logic_chip",
     "smelting/xycraft_world/smelting/aluminum",
+    "smelting/immersiveengineering/smelting/ingot_aluminum",
   ],
   hostilenetworks: [
     "sim_chamber",
