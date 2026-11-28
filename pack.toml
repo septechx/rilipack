@@ -1,12 +1,12 @@
 name = "Rilipack"
 author = "septechx"
-version = "0.12.0"
+version = "0.13.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c7d53aa0a55aa290f23fb2f29ac805d2034ab4b37825a9c58bb0bfb4a997a760"
+hash = "b5194e63ff889213936cfc220d7b20c3e625a3f686dc8455835b1249e037eba8"
 
 [versions]
 forge = "47.4.13"

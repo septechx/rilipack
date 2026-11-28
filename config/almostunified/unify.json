@@ -6,7 +6,8 @@
     "create",
     "immersiveengineering",
     "mekanism",
-    "thermal"
+    "thermal",
+    "createmetallurgy"
   ],
   "stoneStrata": [
     "stone",
