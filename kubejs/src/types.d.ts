@@ -315,7 +315,9 @@ declare namespace ServerEvents {
 
   type Recipe = {
     getId(): string;
+    getOriginalRecipeResult(): Item;
     remove(): void;
+    set<K>(key: keyof K, value: K[keyof K]): void;
   };
 
   type RecipeEvent = {
@@ -363,6 +365,7 @@ declare class Item {
   public static of(id: string, count?: number): Item;
   public static getEmpty(): Item;
   public withChance(chance: number): Item;
+  public withCount(count: number): Item;
 }
 
 declare class Fluid {
