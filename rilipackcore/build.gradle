@@ -163,7 +163,10 @@ dependencies {
     implementation fg.deobf("maven.modrinth:jade:${jade_version}+forge")
     implementation fg.deobf("maven.modrinth:ldlib:mc1.20.1-${ldlib_version}-forge")
     implementation fg.deobf("maven.modrinth:create:mc1.20.1-${create_version}")
-    implementation fg.deobf("curse.maven:createoptical-1007714:6336887")
+    // "implementation" breaks runData bacause of changes in create
+    // There is a newer version but it is incompatible with current mixin
+    // TODO: Update from 0.3.1 (6336887) to 0.4.2 (8035900) and switch to modrinth
+    compileOnly fg.deobf("curse.maven:createoptical-1007714:6336887")
     implementation fg.deobf("curse.maven:tfmg-693815:7279743")
     implementation fg.deobf("net.createmod.ponder:Ponder-Forge-${minecraft_version}:${ponder_version}")
 
