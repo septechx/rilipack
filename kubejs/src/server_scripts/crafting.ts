@@ -97,6 +97,12 @@ ServerEvents.recipes((e) => {
     "#forge:coal_coke",
   );
 
+  e.replaceInput(
+    { id: "minecraft:cauldron" },
+    "minecraft:iron_ingot",
+    "#forge:plates/iron",
+  );
+
   replaceInput("actuallyadditions:rice", "#forge:crops/rice");
   replaceInput("tfmg:hardened_planks", "#forge:treated_wood");
   replaceInput("cyclic:biomass", "#forge:fuels/bio");
