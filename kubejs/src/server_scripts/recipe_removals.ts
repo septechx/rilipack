@@ -12,16 +12,21 @@ const REMOVALS = {
     "crafting/capacitor_lv",
     "crafting/capacitor_mv",
     "crafting/capacitor_hv",
-    "crafting/raw_hammercrushing_aluminum",
     "blueprint/component_steel",
     "blueprint/component_iron",
+    "crusher/raw_ore_aluminum",
+    "crusher/raw_block_aluminum",
+    "cokeoven/charcoal",
+    "cokeoven/coke_block",
+    "cokeoven/coke",
+    "alloysmelter/bronze",
+    "alloysmelter/brass",
+    "alloysmelter/constantan",
+    "alloysmelter/electrum",
     "arcfurnace/ore_aluminum",
     "arcfurnace/raw_ore_aluminum",
     "arcfurnace/raw_block_aluminum",
-    "crusher/raw_ore_aluminum",
-    "crusher/raw_block_aluminum",
-    "smelting/ingot_aluminum",
-    "smelting/ingot_aluminum_from_blasting",
+    "arcfurnace/steel",
   ],
   tfmg: [
     "industrial_blasting/steel",
@@ -40,15 +45,21 @@ const REMOVALS = {
     "casting/steel",
     "casting/silicon",
     "casting/cinderblock",
+    "mixing/constantan",
     "synthetic_string_from_ingots_rubber_stonecutting",
   ],
   jaopca: [
     "create.material_to_plate.plastic",
     "immersiveengineering.material_to_plate_hammer.plastic",
     "immersiveengineering.material_to_plate.plastic",
+    "immersiveengineering.dust_to_material.refined_obsidian",
     "storage_blocks.to_material.obsidian",
   ],
-  minecraft: ["enchanting_table", "netherite_ingot"],
+  minecraft: [
+    "enchanting_table",
+    "netherite_ingot",
+    "copper_ingot_from_waxed_copper_block",
+  ],
   quark: ["automation/crafting/obsidian_pressure_plate"],
   cyclic: ["disenchanter"],
   brewinandchewin: ["emptying/create/honey_bottle"],
@@ -59,13 +70,12 @@ const REMOVALS = {
     "compat/create/printed_engineering",
     "compat/create/printed_logic",
   ],
-  xycraft_world: ["blasting/aluminum", "smelting/aluminum"],
   laserio: ["logic_chip"],
   createdieselgenerators: ["compression_molding/blaze_rod"],
   enderio: [
     "smelting/laserio/logic_chip",
-    "smelting/xycraft_world/smelting/aluminum",
-    "smelting/immersiveengineering/smelting/ingot_aluminum",
+    "smelting/mekanism/processing/netherite/ingot_from_dust_smelting",
+    "smelting/mekanism/processing/bronze/ingot/from_dust_smelting",
   ],
   hostilenetworks: [
     "sim_chamber",
@@ -81,9 +91,102 @@ const REMOVALS = {
     "crushing/raw_aluminum",
     "crushing/raw_aluminum_block",
     "crushing/aluminum_ore",
+    "mixing/brass_ingot",
+  ],
+  northstar: [
+    "crushing/mars_deep_iron_ore",
+    "crushing/mars_iron_ore",
+    "electrolysis/brine",
+  ],
+  createaddition: ["compat/immersiveengineering/constantan", "mixing/electrum"],
+  createmetallurgy: [
+    "entity_melting/wither_skeleton",
+    "alloying/steel",
+    "alloying/netherite",
   ],
 };
 
+const SMELTING_METALS = [
+  "iron",
+  "copper",
+  "gold",
+  "netherite",
+  "bronze",
+  "refined_obsidian",
+  "osmium",
+  "tin",
+  "iesnium",
+  "naquadah",
+  "zinc",
+  "brass",
+  "titanium",
+  "lithium",
+  "hop_graphite",
+  "aluminum",
+  "lead",
+  "silver",
+  "nickel",
+  "uranium",
+  "constantan",
+  "electrum",
+  "steel",
+  "copper_alloy",
+  "energetic_alloy",
+  "vibrant_alloy",
+  "redstone_alloy",
+  "conductive_alloy",
+  "pulsating_alloy",
+  "dark_steel",
+  "soularium",
+  "end_steel",
+  "obdurium",
+  "tungsten",
+];
+const SMELTING_RECIPE_TYPES = ["minecraft:smelting", "minecraft:blasting"];
+const SMELTING_OUTPUT_CATEGORIES = ["ingots", "storage_blocks"];
+
 ServerEvents.recipes((e) => {
   global.forEachItem(REMOVALS, (ident) => e.remove({ id: ident }));
+
+  for (const metal of SMELTING_METALS) {
+    e.remove({
+      id: `immersiveengineering:crafting/raw_hammercrushing_${metal}`,
+    });
+    e.remove({ id: `immersiveengineering:crafting/hammercrushing_${metal}` });
+
+    e.remove({
+      input: `#forge:nuggets/${metal}`,
+      output: `#forge:ingots/${metal}`,
+    });
+    e.remove({
+      input: `#forge:ingots/${metal}`,
+      output: `#forge:nuggets/${metal}`,
+    });
+    e.remove({
+      input: `#forge:storage_blocks/${metal}`,
+      output: `#forge:ingots/${metal}`,
+    });
+    e.remove({
+      input: `#forge:ingots/${metal}`,
+      output: `#forge:storage_blocks/${metal}`,
+    });
+
+    for (const category of SMELTING_OUTPUT_CATEGORIES) {
+      e.forEachRecipe(
+        {
+          type: "minecraft:smelting",
+          output: `#forge:${category}/${metal}`,
+        },
+        (recipe) => {
+          e.remove({
+            id: `enderio:smelting/${`${recipe.id}`.replace(":", "/")}`,
+          });
+        },
+      );
+
+      for (const type of SMELTING_RECIPE_TYPES) {
+        e.remove({ type, output: `#forge:${category}/${metal}` });
+      }
+    }
+  }
 });

@@ -86,6 +86,8 @@ global.REMOVALS = {
   tinyredstone: ["silicon_compound", "silicon"],
   laserio: ["logic_chip_raw", "laser_connector_advanced"],
   enderio: ["primitive_alloy_smelter", "stirling_generator"],
+  createmetallurgy: ["coke"],
+  northstar: ["solar_panel", "combustion_engine", "circuit_engraver"],
 };
 
 global.forEachItem = (map, f) => {

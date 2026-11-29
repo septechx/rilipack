@@ -1428,6 +1428,11 @@ hash = "7e9ef26310359f482e595815664b3d08381b30c6517c32a58078b0999e1d953a"
 metafile = true
 
 [[files]]
+file = "mods/kubejs-enderio.pw.toml"
+hash = "24d66755c26066b275bd973beec284c1d894e6c1f9a2ce16ebafccfeaa2502d3"
+metafile = true
+
+[[files]]
 file = "mods/kubejs-immersive-engineering-unofficial.pw.toml"
 hash = "7ae9c42d464cec49e3f4f9da4cea255dcc352e263acd5068f9ece78f55203e6a"
 metafile = true
@@ -1809,7 +1814,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.2.1.jar"
-hash = "7ddffd58d392587be5f565a0ce247b8960d67e80cd63cf937ade98f182c537fc"
+hash = "dd34aff69d49ab9749139051ec361e1a3c16813d2e09d3486db30c70cb85a0e2"
 
 [[files]]
 file = "mods/searchables.pw.toml"

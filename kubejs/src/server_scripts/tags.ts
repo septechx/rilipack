@@ -1,5 +1,8 @@
 ServerEvents.tags("item", (e) => {
   e.add("forge:dusts/saltpeter", "tfmg:nitrate_dust");
+
+  e.add("forge:coal_coke", "tfmg:coal_coke");
+
   e.removeAll("apotheosis:boon_drops");
 });
 

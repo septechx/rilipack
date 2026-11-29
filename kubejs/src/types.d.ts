@@ -227,14 +227,19 @@ declare namespace StartupEvents {
 
 declare namespace ServerEvents {
   type RecipeFilter =
+    | string
+    | RegExp
+    | RecipeFilter[]
     | {
-      id: string;
-    }
-    | {
-      input: ItemLike;
-    }
-    | {
-      output: ItemLike;
+      exact?: boolean;
+      id?: string | RegExp;
+      input?: ItemLike;
+      output?: ItemLike;
+      type?: string;
+      mod?: string;
+      not?: RecipeFilter;
+      or?: RecipeFilter[];
+      group?: string;
     };
 
   type SequencedAssemblyStep = unknown;
@@ -307,9 +312,17 @@ declare namespace ServerEvents {
     immersiveengineering: IERecipesAPI;
   };
 
+  type Recipe = {
+    id: string;
+  };
+
   type RecipeEvent = {
     recipes: RecipesAPI;
 
+    forEachRecipe(
+      filter: RecipeFilter,
+      callback: (recipe: Recipe) => void,
+    ): void;
     replaceInput(
       filter: RecipeFilter,
       toReplace: string,

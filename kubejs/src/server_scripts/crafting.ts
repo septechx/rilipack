@@ -91,6 +91,12 @@ ServerEvents.recipes((e) => {
     "#forge:ingots/brass",
   );
 
+  e.replaceInput(
+    { id: "tfmg:crushing/coal_coke" },
+    "tfmg:coal_coke",
+    "#forge:coal_coke",
+  );
+
   replaceInput("actuallyadditions:rice", "#forge:crops/rice");
   replaceInput("tfmg:hardened_planks", "#forge:treated_wood");
   replaceInput("cyclic:biomass", "#forge:fuels/bio");
