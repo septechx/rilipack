@@ -14,6 +14,12 @@ ServerEvents.recipes((e) => {
     ["tfmg:magnetic_alloy_ingot"],
     "immersiveengineering:component_iron",
   );
+
+  e.recipes.immersiveengineering.crusher(
+    Item.of("tfmg:bauxite_powder", 1),
+    "#forge:raw_materials/aluminum",
+    [Item.of("tfmg:bauxite_powder", 1).withChance(0.5)],
+  );
 });
 
 function __blueprintRecipe(e: ServerEvents.RecipeEvent) {

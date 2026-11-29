@@ -303,6 +303,7 @@ declare namespace ServerEvents {
       ingredients: ItemLike[],
       category: IEBlueprintCategory,
     ): void;
+    crusher(result: ItemLike, input: ItemLike, secondaries?: Item[]): void;
   };
 
   type RecipesAPI = {
@@ -313,7 +314,8 @@ declare namespace ServerEvents {
   };
 
   type Recipe = {
-    id: string;
+    getId(): string;
+    remove(): void;
   };
 
   type RecipeEvent = {

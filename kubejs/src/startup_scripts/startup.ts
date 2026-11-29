@@ -39,6 +39,11 @@ global.REMOVALS = {
     "electric_switch",
     "converter",
     "hardened_planks",
+    "lithium_ore",
+    "deepslate_lithium_ore",
+    "raw_lithium_block",
+    "raw_lithium",
+    "crushed_raw_lithium",
   ],
   createaddition: [
     "spool",

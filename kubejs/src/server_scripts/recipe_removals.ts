@@ -53,6 +53,9 @@ const REMOVALS = {
     "immersiveengineering.material_to_plate_hammer.plastic",
     "immersiveengineering.material_to_plate.plastic",
     "immersiveengineering.dust_to_material.refined_obsidian",
+    "immersiveengineering.raw_material_to_dust_hammer.iesnium",
+    "immersiveengineering.raw_material_to_dust_hammer.naquadah",
+    "immersiveengineering.raw_material_to_dust_hammer.titanium",
     "storage_blocks.to_material.obsidian",
   ],
   minecraft: [
@@ -103,6 +106,10 @@ const REMOVALS = {
     "entity_melting/wither_skeleton",
     "alloying/steel",
     "alloying/netherite",
+    "melting/lithium/raw_material",
+    "melting/aluminum/raw_material",
+    "bulk_melting/lithium/raw_block",
+    "bulk_melting/aluminum/raw_block",
   ],
 };
 
@@ -142,7 +149,6 @@ const SMELTING_METALS = [
   "obdurium",
   "tungsten",
 ];
-const SMELTING_RECIPE_TYPES = ["minecraft:smelting", "minecraft:blasting"];
 const SMELTING_OUTPUT_CATEGORIES = ["ingots", "storage_blocks"];
 
 ServerEvents.recipes((e) => {
@@ -171,6 +177,42 @@ ServerEvents.recipes((e) => {
       output: `#forge:storage_blocks/${metal}`,
     });
 
+    e.remove({
+      type: "occultism:crushing",
+      output: `#forge:dusts/${metal}`,
+    });
+
+    e.forEachRecipe(
+      {
+        type: `immersiveengineering:crusher`,
+        input: `#forge:raw_materials/${metal}`,
+        output: `#forge:dusts/${metal}`,
+      },
+      (recipe) => {
+        recipe.remove();
+        e.recipes.immersiveengineering.crusher(
+          `#create:crushed_raw_materials/${metal}`,
+          `#forge:raw_materials/${metal}`,
+          [Item.of("create:experience_nugget").withChance(0.75)],
+        );
+      },
+    );
+    e.forEachRecipe(
+      {
+        type: `immersiveengineering:crusher`,
+        input: `#forge:storage_blocks/raw_${metal}`,
+        output: `#forge:dusts/${metal}`,
+      },
+      (recipe) => {
+        recipe.remove();
+        e.recipes.immersiveengineering.crusher(
+          Item.of(`#create:crushed_raw_materials/${metal}`, 9),
+          `#forge:storage_blocks/raw_${metal}`,
+          [Item.of("create:experience_nugget", 9).withChance(0.75)],
+        );
+      },
+    );
+
     for (const category of SMELTING_OUTPUT_CATEGORIES) {
       e.forEachRecipe(
         {
@@ -178,15 +220,16 @@ ServerEvents.recipes((e) => {
           output: `#forge:${category}/${metal}`,
         },
         (recipe) => {
+          recipe.remove();
           e.remove({
-            id: `enderio:smelting/${`${recipe.id}`.replace(":", "/")}`,
+            id: `enderio:smelting/${recipe.getId().replace(":", "/")}`,
           });
         },
       );
-
-      for (const type of SMELTING_RECIPE_TYPES) {
-        e.remove({ type, output: `#forge:${category}/${metal}` });
-      }
+      e.remove({
+        type: "minecraft:blasting",
+        output: `#forge:${category}/${metal}`,
+      });
     }
   }
 });
