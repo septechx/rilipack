@@ -15,10 +15,15 @@ public class DataGenerators {
         DataGenerator generator = event.getGenerator();
         PackOutput packOutput = generator.getPackOutput();
         ExistingFileHelper existingFileHelper = event.getExistingFileHelper();
+        var lookupProvider = event.getLookupProvider();
 
         generator.addProvider(event.includeServer(), RilipackcoreLootTableProvider.create(packOutput));
         generator.addProvider(event.includeClient(), new RilipackcoreBlockStateProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new RilipackcoreItemModelProvider(packOutput, existingFileHelper));
-        generator.addProvider(event.includeServer(), new RilipackcoreBlockTagProvider(packOutput, event.getLookupProvider(), existingFileHelper));
+
+        var blockTags = new RilipackcoreBlockTagProvider(packOutput, lookupProvider, existingFileHelper);
+        generator.addProvider(event.includeServer(), blockTags);
+        generator.addProvider(event.includeServer(),
+                new RilipackcoreItemTagProvider(packOutput, lookupProvider, blockTags.contentsGetter(), existingFileHelper));
     }
 }

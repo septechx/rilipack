@@ -1,0 +1,13 @@
+Third-party notices for Rilipack Core
+=====================================
+
+Hammer, file and saw item textures
+----------------------------------
+Source:  GregTech-Modern <https://github.com/GregTechCEu/GregTech-Modern>,
+         assets/gtceu/textures/item/tools/
+Files:   handle_hammer.png, hammer.png, hammer_overlay.png,
+         handle_file.png, file.png, file_overlay.png,
+         handle_saw.png, saw.png, saw_overlay.png
+License: GNU Lesser General Public License version 3 (LGPL-3.0),
+         same license as Rilipack Core (see LICENSE).
+Changes: none

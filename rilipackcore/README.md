@@ -5,6 +5,9 @@ Core mod for the Rilipack modpack.
 ## Credits
 
 - Create: Ez Stock Ticker by Cake, backported to 1.20.1 by septech (MIT)
+- Hammer, file and saw item textures from [GregTech-Modern](https://github.com/GregTechCEu/GregTech-Modern) (LGPL-3.0)
+
+See `src/main/resources/META-INF/THIRD_PARTY_NOTICES.txt`.
 
 ## Building
 

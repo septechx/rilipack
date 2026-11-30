@@ -7,7 +7,7 @@ modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
 authors = "${mod_authors}"
-credits = "Create: Ez Stock Ticker by Cake (MIT)"
+credits = "Create: Ez Stock Ticker by Cake (MIT); hammer/file/saw textures from GregTech-Modern (LGPL-3.0)"
 description = '''${mod_description}'''
 
 [[dependencies."${mod_id}"]]

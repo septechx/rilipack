@@ -1,3 +1,6 @@
-// 1.20.1	2026-01-03T04:29:05.960718117	Item Models: rilipackcore
+// 1.20.1	2026-11-30T15:49:47.562456574	Item Models: rilipackcore
 b39b4041ee76e231a9bea5318e9e5e6e059cf4a7 assets/rilipackcore/models/item/cleanroom_door.json
 96430ac5a71389f526413e8e58fb26809ab834ba assets/rilipackcore/models/item/energy_input_hatch.json
+fb63603dd7024c23fa50487677e2acf826887ed2 assets/rilipackcore/models/item/file_steel.json
+c48228dfac0cc57383db59eef7f73d592c17e871 assets/rilipackcore/models/item/hammer_steel.json
+da9c81ba4b07cbbef0c6740f44f15f1abeff8f52 assets/rilipackcore/models/item/saw_steel.json

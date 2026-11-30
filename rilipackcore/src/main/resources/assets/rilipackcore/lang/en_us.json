@@ -36,5 +36,8 @@
   "ez_stock_ticker.gui.disabled": "Ez Stock Ticker disabled",
   "ez_stock_ticker.gui.disabled_description_1": "The stock ticker input handling is following base create,",
   "ez_stock_ticker.gui.disabled_description_2": "but the search bar will still be automatically selected.",
-  "ez_stock_ticker.gui.click_to_toggle": "Click to toggle"
+  "ez_stock_ticker.gui.click_to_toggle": "Click to toggle",
+  "item.rilipackcore.tool.hammer": "%s Hammer",
+  "item.rilipackcore.tool.file": "%s File",
+  "item.rilipackcore.tool.saw": "%s Saw"
 }

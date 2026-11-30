@@ -1,0 +1,61 @@
+[
+  {
+    "id": "hammer",
+    "tag": "crafting_tools/hammers",
+    "harvestTag": "minecraft:mineable/pickaxe",
+    "craftDamage": 2,
+    "durabilityMultiplier": 2,
+    "baseDurability": 0,
+    "attackDamage": 1.0,
+    "speed": -2.8,
+    "craftPattern": [
+      "II ",
+      "IIS",
+      "II "
+    ],
+    "craftKeys": {
+      "I": "#forge:ingots/%s",
+      "S": "minecraft:stick"
+    }
+  },
+  {
+    "id": "file",
+    "tag": "crafting_tools/files",
+    "harvestTag": null,
+    "craftDamage": 2,
+    "durabilityMultiplier": 1,
+    "baseDurability": 0,
+    "attackDamage": 0.5,
+    "speed": -2.4,
+    "craftPattern": [
+      " P ",
+      " P ",
+      " S "
+    ],
+    "craftKeys": {
+      "P": "#forge:plates/%s",
+      "S": "minecraft:stick"
+    }
+  },
+  {
+    "id": "saw",
+    "tag": "crafting_tools/saws",
+    "harvestTag": "minecraft:mineable/axe",
+    "craftDamage": 3,
+    "durabilityMultiplier": 2,
+    "baseDurability": 0,
+    "attackDamage": 1.0,
+    "speed": -2.4,
+    "craftPattern": [
+      "   ",
+      "PPS",
+      "FHS"
+    ],
+    "craftKeys": {
+      "P": "#forge:plates/%s",
+      "S": "minecraft:stick",
+      "F": "#rilipackcore:crafting_tools/files",
+      "H": "#rilipackcore:crafting_tools/hammers"
+    }
+  }
+]

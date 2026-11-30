@@ -139,6 +139,10 @@ file = "kubejs/client_scripts/client.js"
 hash = "db302df2bf02d2f814c9286095e38ab7e6042a9da5ae8a3a67b013197776ba89"
 
 [[files]]
+file = "kubejs/client_scripts/crafting_tools.js"
+hash = "493a57b690b966a19a774569760abcaf8f57d6912fdbadfb4468a443ecaf64a4"
+
+[[files]]
 file = "kubejs/client_scripts/tooltips.js"
 hash = "885de174735dc2cce059dafc155734fd9fe4cbbf2c546683b35ef45496b971d0"
 
@@ -165,6 +169,10 @@ hash = "e61f5fc542953ff6bed5320ebd3da2fbbc8d7e78fd2172918396b4425154ef1c"
 [[files]]
 file = "kubejs/data/tfmg/recipes/distillation/crude_oil_no_naphtha.json"
 hash = "5e5b93678d5f2845d251e621912518c2cd9b1096140fd370b8cd89786e73b54a"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/configured_feature/lithium_ore.json"
+hash = "ea7264356b67359e9f9951341e916a724554c903a6f36b06e7da9ce7b44bbebe"
 
 [[files]]
 file = "kubejs/probe/cache/cachedForgeEvents.json"
@@ -688,7 +696,11 @@ hash = "86000cfbacde12b023c96bbba52a75b224c44b3bf826d02b078573e7b69e0aae"
 
 [[files]]
 file = "kubejs/server_scripts/crafting.js"
-hash = "6845d357a4291d881afc0e5fd90f2e1e00b75efb80b9f0e1942c500e0799103d"
+hash = "d8436bc2c2b41e0a9e5695e8485bfecbadd73f9ca876958389f9f20699aae419"
+
+[[files]]
+file = "kubejs/server_scripts/crafting_tools.js"
+hash = "fcd4e44198ea2613bb79df237fcf8dff5793ef2266bd4b30b5b8694f34558a21"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
@@ -696,7 +708,7 @@ hash = "ded35de8f76dcc1d1ecc673ff31544cefc3ef6803adefe9a12374a6f6d1dbf51"
 
 [[files]]
 file = "kubejs/server_scripts/immersiveengineering.js"
-hash = "9b2b4c600829e2b162a819f4c7ab476df168ec2ef4627eef7c1db9c0bdfb8419"
+hash = "43078738c1cf687a4e09953a8559aa3724ee3f7306908bd41d994219920f7c78"
 
 [[files]]
 file = "kubejs/server_scripts/multiblocks.js"
@@ -704,7 +716,7 @@ hash = "a5978ba733275680c5db896ad54b9918c4855bd5705453e8b3c5df281b8b7f7d"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_removals.js"
-hash = "63bf18cf4c280e7bb113b4c356938d576da6bfc1cdf17d2faf9925cab85225e0"
+hash = "8d3e4b62f30f6e031fe8c129f4b8620906483c49ba5022c59786bcb0e5f38a50"
 
 [[files]]
 file = "kubejs/server_scripts/server.js"
@@ -712,11 +724,19 @@ hash = "fd12f1cbffa5417cf4f1c6c46489611ba536481c9f64978ea5487a2b127deb6f"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
-hash = "a957cfa083f3ff7427195a1130fc8d1cdeba55f8d64041d3e1b79fb045842510"
+hash = "e212bc3d3cd65e437df2fc277c228f10f5b42e6e82f075fa944e2284d7a357a9"
 
 [[files]]
 file = "kubejs/server_scripts/tweaks/elytra.js"
 hash = "64f2abd18af6ffe4387ff7905ee3fb894e58a7cc6c4356f0e27a9778009ca3c6"
+
+[[files]]
+file = "kubejs/server_scripts/tweaks/ore_processing.js"
+hash = "acf24a31f3dbc49d18176e0a6748230e4f25301b4947a7c9713804ac6011dff2"
+
+[[files]]
+file = "kubejs/server_scripts/tweaks/wood_processing.js"
+hash = "ac46daa48dc132f1d9e8e22773e70dd789b71f39b3325150782ac2626e17a02d"
 
 [[files]]
 file = "kubejs/server_scripts/xycraft.js"
@@ -740,7 +760,11 @@ hash = "d3676d9dbe9d8c7e21ccbdaeb32132a47dc66541484c2790155c288f3bc7e899"
 
 [[files]]
 file = "kubejs/startup_scripts/startup.js"
-hash = "069e346cee1160948bc03623bf183448537b20f6a0be1a605a1bec4874f2aab6"
+hash = "167d1ad7a81bf6a0fa659226acddf83a973584d47575794ad2f15549adfe06a5"
+
+[[files]]
+file = "kubejs/tool_defs.js"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "mods/actually-subtractions.pw.toml"
@@ -1813,8 +1837,8 @@ hash = "fe6078ab5a7188a927df85ac72a8226af625dabcc9325335352ff8d6b5a1ed09"
 metafile = true
 
 [[files]]
-file = "mods/rilipackcore-0.2.1.jar"
-hash = "dd34aff69d49ab9749139051ec361e1a3c16813d2e09d3486db30c70cb85a0e2"
+file = "mods/rilipackcore-0.3.0.jar"
+hash = "ed860ab707668bf7e438250d988166ef58dd7798844a391c34c6cc17004b0980"
 
 [[files]]
 file = "mods/searchables.pw.toml"

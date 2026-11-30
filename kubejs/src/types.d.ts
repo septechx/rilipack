@@ -43,7 +43,18 @@ declare namespace LootJS {
 
 declare namespace ItemEvents {
   type ItemTooltipEvent = {
-    add(item: string | string[] | RegExp, tooltip: string | Text): void;
+    add(
+      item: string | string[] | RegExp | Ingredient,
+      tooltip: string | Text,
+    ): void;
+    addAdvanced(
+      item: Ingredient,
+      handler: (
+        stack: ItemStack,
+        advanced: boolean,
+        tooltip: { add(value: unknown): void },
+      ) => void,
+    ): void;
   };
 
   /**
@@ -361,6 +372,10 @@ declare namespace ServerEvents {
   ): void;
 }
 
+declare class ItemStack {
+  public readonly id: string;
+}
+
 declare class Item {
   public static of(id: string, count?: number): Item;
   public static getEmpty(): Item;
@@ -374,7 +389,12 @@ declare class Fluid {
 
 declare class Ingredient {
   public static all: Ingredient;
+  public static of(item: ItemLike): Ingredient;
 }
+
+declare const Java: {
+  loadClass(className: string): any;
+};
 
 declare class Player {
   /**
@@ -393,8 +413,7 @@ declare class Text {
 
 declare type ItemLike = string | Item | Fluid;
 
-// @ts-expect-error
-declare const global: {
+declare var global: {
   REMOVALS: Record<string, string[]>;
   forEachItem: (
     map: Record<string, string[]>,

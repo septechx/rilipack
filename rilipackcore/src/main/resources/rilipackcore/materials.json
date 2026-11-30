@@ -1,0 +1,13 @@
+[
+  {
+    "id": "steel",
+    "name": "Steel",
+    "durability": 500,
+    "harvestLevel": 3,
+    "speed": 6.0,
+    "attackDamage": 2.0,
+    "enchantability": 10,
+    "repairTag": "forge:ingots/steel",
+    "color": "#9A9A9E"
+  }
+]
