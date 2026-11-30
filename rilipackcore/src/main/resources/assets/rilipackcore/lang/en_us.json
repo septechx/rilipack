@@ -39,5 +39,6 @@
   "ez_stock_ticker.gui.click_to_toggle": "Click to toggle",
   "item.rilipackcore.tool.hammer": "%s Hammer",
   "item.rilipackcore.tool.file": "%s File",
-  "item.rilipackcore.tool.saw": "%s Saw"
+  "item.rilipackcore.tool.saw": "%s Saw",
+  "item.rilipackcore.tool.wrench": "%s Wrench"
 }

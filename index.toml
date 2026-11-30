@@ -1858,7 +1858,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.3.0.jar"
-hash = "ec1c768f37f1feb123b30936b987e776c19d72671fd44eacc79f2b03e9677432"
+hash = "58759712075d63580583038e4c73035509bee82897504bfb0d48865898d7dbba"
 
 [[files]]
 file = "mods/searchables.pw.toml"

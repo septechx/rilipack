@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "rilipackcore:item/handle_wrench",
+    "layer1": "rilipackcore:item/wrench",
+    "layer2": "rilipackcore:item/wrench_overlay"
+  }
+}
