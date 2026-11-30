@@ -1,0 +1,13 @@
+name = "Just Enough Mekanism Multiblocks"
+filename = "JustEnoughMekanismMultiblocks-1.20.1-4.27.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8d14fbffb7b4b23ab16e9c0ac1b27da549954fff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9068209
+project-id = 898746

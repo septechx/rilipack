@@ -736,7 +736,7 @@ hash = "acf24a31f3dbc49d18176e0a6748230e4f25301b4947a7c9713804ac6011dff2"
 
 [[files]]
 file = "kubejs/server_scripts/tweaks/wood_processing.js"
-hash = "ac46daa48dc132f1d9e8e22773e70dd789b71f39b3325150782ac2626e17a02d"
+hash = "335f235a28fbb90e65d971799e628efbdb1595f02f78e3c2ce2e07b85b897eed"
 
 [[files]]
 file = "kubejs/server_scripts/xycraft.js"
@@ -1432,6 +1432,11 @@ hash = "36bb8d1caf3421773f37bd7057706f2eb7bdc04922e061e639496412f57011c7"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-mekanism-multiblocks.pw.toml"
+hash = "3232148d5da07e97f0b1c03d6d8f826e49aae0060a8c43a71edd01a0e0111351"
+metafile = true
+
+[[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "2f4dd47f2ac99a55c332638116596bbdc38a06ac86336bb662e42c604c3a96e6"
 metafile = true
@@ -1597,8 +1602,18 @@ hash = "a76a1f1d2139ebe5c31c628ed4bb01f3795cfae931dda4093047260507bbfd43"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-ponders.pw.toml"
+hash = "ac442a88ce4c495b395ecca7f05bce9f1fb529a4ea8e476c09d0529b29ffde3e"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-tools.pw.toml"
 hash = "79d2c3838fee0967f3c26d84e33a4848045abfcea369b717021cb8b8becbb640"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-x-create-northstar.pw.toml"
+hash = "1753303f7e59b763dda7355da7bd121664fe37f7ebe93962bc4416beb6e6b151"
 metafile = true
 
 [[files]]
@@ -1838,7 +1853,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.3.0.jar"
-hash = "ed860ab707668bf7e438250d988166ef58dd7798844a391c34c6cc17004b0980"
+hash = "2f68f7f77f5cf8cd4898895651bd2cca2897d3011501c265f5677502c6f56b16"
 
 [[files]]
 file = "mods/searchables.pw.toml"

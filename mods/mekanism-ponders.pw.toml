@@ -1,0 +1,13 @@
+name = "Mekanism: Ponders"
+filename = "mekanism_ponders-1.0.4-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "996e2ff75defc4192c15748d0f3cde3857928721"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9110061
+project-id = 1448575
