@@ -1,5 +1,18 @@
 {
   "values": [
+    "rilipackcore:hammer_iron",
+    "rilipackcore:hammer_bronze",
+    "rilipackcore:hammer_refined_obsidian",
+    "rilipackcore:hammer_refined_glowstone",
+    "rilipackcore:hammer_osmium",
+    "rilipackcore:hammer_manasteel",
+    "rilipackcore:hammer_terrasteel",
+    "rilipackcore:hammer_elementium",
+    "rilipackcore:hammer_iesnium",
+    "rilipackcore:hammer_titanium",
+    "rilipackcore:hammer_cast_iron",
+    "rilipackcore:hammer_aluminum",
+    "rilipackcore:hammer_constantan",
     "rilipackcore:hammer_steel"
   ]
 }

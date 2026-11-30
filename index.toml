@@ -1417,6 +1417,11 @@ hash = "9482df68dbfa37997b45261992051d5dbcbb0d3d9f4ca766d548bcffdf825060"
 metafile = true
 
 [[files]]
+file = "mods/jaopca-extras.pw.toml"
+hash = "a7b62b9a92190da44aa528ff2e8b861874e99a50af59232958dfd97ae2056f44"
+metafile = true
+
+[[files]]
 file = "mods/jaopca.pw.toml"
 hash = "7d07cb96fb76956e5dc310bbddebb2257fb368e45216f2b67254537d374fd233"
 metafile = true
@@ -1853,7 +1858,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.3.0.jar"
-hash = "2f68f7f77f5cf8cd4898895651bd2cca2897d3011501c265f5677502c6f56b16"
+hash = "ec1c768f37f1feb123b30936b987e776c19d72671fd44eacc79f2b03e9677432"
 
 [[files]]
 file = "mods/searchables.pw.toml"

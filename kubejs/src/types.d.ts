@@ -50,7 +50,7 @@ declare namespace ItemEvents {
     addAdvanced(
       item: Ingredient,
       handler: (
-        stack: ItemStack,
+        stack: Item,
         advanced: boolean,
         tooltip: { add(value: unknown): void },
       ) => void,
@@ -327,6 +327,7 @@ declare namespace ServerEvents {
   type Recipe = {
     getId(): string;
     getOriginalRecipeResult(): Item;
+    getOriginalRecipeIngredients(): Ingredient[];
     remove(): void;
     set<K>(key: keyof K, value: K[keyof K]): void;
   };
@@ -372,11 +373,9 @@ declare namespace ServerEvents {
   ): void;
 }
 
-declare class ItemStack {
-  public readonly id: string;
-}
-
 declare class Item {
+  public readonly id: string;
+
   public static of(id: string, count?: number): Item;
   public static getEmpty(): Item;
   public withChance(chance: number): Item;
@@ -411,7 +410,7 @@ declare class Text {
   public red(): Text;
 }
 
-declare type ItemLike = string | Item | Fluid;
+declare type ItemLike = string | Item | Fluid | Ingredient;
 
 declare var global: {
   REMOVALS: Record<string, string[]>;

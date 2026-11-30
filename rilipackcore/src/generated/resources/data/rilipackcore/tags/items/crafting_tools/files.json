@@ -1,5 +1,18 @@
 {
   "values": [
+    "rilipackcore:file_iron",
+    "rilipackcore:file_bronze",
+    "rilipackcore:file_refined_obsidian",
+    "rilipackcore:file_refined_glowstone",
+    "rilipackcore:file_osmium",
+    "rilipackcore:file_manasteel",
+    "rilipackcore:file_terrasteel",
+    "rilipackcore:file_elementium",
+    "rilipackcore:file_iesnium",
+    "rilipackcore:file_titanium",
+    "rilipackcore:file_cast_iron",
+    "rilipackcore:file_aluminum",
+    "rilipackcore:file_constantan",
     "rilipackcore:file_steel"
   ]
 }

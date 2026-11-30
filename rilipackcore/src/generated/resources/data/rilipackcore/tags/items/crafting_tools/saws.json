@@ -1,5 +1,18 @@
 {
   "values": [
+    "rilipackcore:saw_iron",
+    "rilipackcore:saw_bronze",
+    "rilipackcore:saw_refined_obsidian",
+    "rilipackcore:saw_refined_glowstone",
+    "rilipackcore:saw_osmium",
+    "rilipackcore:saw_manasteel",
+    "rilipackcore:saw_terrasteel",
+    "rilipackcore:saw_elementium",
+    "rilipackcore:saw_iesnium",
+    "rilipackcore:saw_titanium",
+    "rilipackcore:saw_cast_iron",
+    "rilipackcore:saw_aluminum",
+    "rilipackcore:saw_constantan",
     "rilipackcore:saw_steel"
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "rilipackcore:item/handle_hammer",
+    "layer1": "rilipackcore:item/hammer",
+    "layer2": "rilipackcore:item/hammer_overlay"
+  }
+}

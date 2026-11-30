@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-30T00:45:21.116308656	Tags for minecraft:item mod id rilipackcore
-54174c29f115982ca48eb71286e0f1331b8042b6 data/rilipackcore/tags/items/crafting_tools/files.json
-7b945a2d447ecf27e2c39de75ef52bf59428d213 data/rilipackcore/tags/items/crafting_tools/hammers.json
-469ac612b7abfc4414e95ecc80c8c7063e86391f data/rilipackcore/tags/items/crafting_tools/saws.json
+// 1.20.1	2026-11-30T19:34:11.946447054	Tags for minecraft:item mod id rilipackcore
+9b9105ae6c34c863b4b9d239e4107eff9ee440a2 data/rilipackcore/tags/items/crafting_tools/files.json
+243832ee7cfada104db71757c5cc2e1000e1b1f8 data/rilipackcore/tags/items/crafting_tools/hammers.json
+28fd91b441055db38366438a28bbcd51e5fc0db2 data/rilipackcore/tags/items/crafting_tools/saws.json

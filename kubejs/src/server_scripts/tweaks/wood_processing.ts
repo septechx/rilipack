@@ -7,6 +7,12 @@ ServerEvents.recipes((e) => {
     },
     (recipe) => {
       recipe.set("result", recipe.getOriginalRecipeResult().withCount(2));
+      e.shapeless(
+        recipe.getOriginalRecipeResult(),
+        recipe
+          .getOriginalRecipeIngredients()
+          .concat([Ingredient.of("#rilipackcore:crafting_tools/saws")]),
+      );
     },
   );
 });

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "rilipackcore:item/handle_saw",
+    "layer1": "rilipackcore:item/saw",
+    "layer2": "rilipackcore:item/saw_overlay"
+  }
+}

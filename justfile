@@ -13,6 +13,9 @@ mod:
   rm mods/rilipackcore-*.jar
   cp "rilipackcore/build/libs/rilipackcore-{{mod_version}}.jar" mods/
 
+data:
+  ./rilipackcore/gradlew --no-daemon -p rilipackcore runData
+
 refresh:
   packwiz refresh
 
