@@ -15,4 +15,15 @@ ServerEvents.recipes((e) => {
       );
     },
   );
+
+  e.forEachRecipe(
+    {
+      type: "create:cutting",
+      input: "#minecraft:logs",
+      output: "#minecraft:planks",
+    },
+    (recipe) => {
+      recipe.set("results", recipe.getOriginalRecipeResult().withCount(4));
+    },
+  );
 });
