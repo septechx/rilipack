@@ -22,7 +22,7 @@ hash = "ad711622f9b8c5cc8115f52396f5d82587b809fb20cbf9d94c7744aeebcaf4d5"
 
 [[files]]
 file = "config/almostunified/unify.json"
-hash = "8481606f22eece704e97a42b6a99a0dfcd54096c0aab0098630cddfd41d21df1"
+hash = "c4999a7c9dfc3d61965533e6b31a8f38e32f4bd561c61839f01a3540fd8124ed"
 
 [[files]]
 file = "config/global_packs.toml"
@@ -716,7 +716,7 @@ hash = "a5978ba733275680c5db896ad54b9918c4855bd5705453e8b3c5df281b8b7f7d"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_removals.js"
-hash = "8d3e4b62f30f6e031fe8c129f4b8620906483c49ba5022c59786bcb0e5f38a50"
+hash = "6a431dc6c1b34de301a4afd198e0ab42a706361aeec0964006d175835e363948"
 
 [[files]]
 file = "kubejs/server_scripts/server.js"
@@ -724,7 +724,7 @@ hash = "fd12f1cbffa5417cf4f1c6c46489611ba536481c9f64978ea5487a2b127deb6f"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
-hash = "e212bc3d3cd65e437df2fc277c228f10f5b42e6e82f075fa944e2284d7a357a9"
+hash = "7540dbe29ecfb798beb46925696ed242ae563ef6faa8a37c1cdb7e592aef6dc2"
 
 [[files]]
 file = "kubejs/server_scripts/tweaks/elytra.js"
@@ -732,7 +732,11 @@ hash = "64f2abd18af6ffe4387ff7905ee3fb894e58a7cc6c4356f0e27a9778009ca3c6"
 
 [[files]]
 file = "kubejs/server_scripts/tweaks/ore_processing.js"
-hash = "acf24a31f3dbc49d18176e0a6748230e4f25301b4947a7c9713804ac6011dff2"
+hash = "85528b1ef123ad82406bf552660f2ba53538d8fc0254d44a8d1d17e18a14990f"
+
+[[files]]
+file = "kubejs/server_scripts/tweaks/plate_crafting.js"
+hash = "207d62e64edd70b92205e5ddcd4d29507bb09af34ed88962976b9d540835c4c7"
 
 [[files]]
 file = "kubejs/server_scripts/tweaks/wood_processing.js"
@@ -760,7 +764,7 @@ hash = "d3676d9dbe9d8c7e21ccbdaeb32132a47dc66541484c2790155c288f3bc7e899"
 
 [[files]]
 file = "kubejs/startup_scripts/startup.js"
-hash = "167d1ad7a81bf6a0fa659226acddf83a973584d47575794ad2f15549adfe06a5"
+hash = "e6b0bcc3c7751acf2814fa750c0b766356e61ace4763d16dfaee6011ee10881b"
 
 [[files]]
 file = "kubejs/tool_defs.js"
@@ -1858,7 +1862,7 @@ metafile = true
 
 [[files]]
 file = "mods/rilipackcore-0.3.0.jar"
-hash = "58759712075d63580583038e4c73035509bee82897504bfb0d48865898d7dbba"
+hash = "94d31ba4e97a134a672f382b7d8515186b7cbfead1fe44db5324d4c63c42497d"
 
 [[files]]
 file = "mods/searchables.pw.toml"

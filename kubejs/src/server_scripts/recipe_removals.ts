@@ -56,7 +56,11 @@ const REMOVALS = {
     "immersiveengineering.raw_material_to_dust_hammer.iesnium",
     "immersiveengineering.raw_material_to_dust_hammer.naquadah",
     "immersiveengineering.raw_material_to_dust_hammer.titanium",
+    "immersiveengineering.ore_to_dust_hammer.iesnium",
+    "immersiveengineering.ore_to_dust_hammer.naquadah",
+    "immersiveengineering.ore_to_dust_hammer.titanium",
     "storage_blocks.to_material.obsidian",
+    "plates.rose_quartz",
   ],
   minecraft: [
     "enchanting_table",

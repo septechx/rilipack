@@ -326,6 +326,7 @@ declare namespace ServerEvents {
 
   type Recipe = {
     getId(): string;
+    id(id: string): Recipe;
     getOriginalRecipeResult(): Item;
     getOriginalRecipeIngredients(): Ingredient[];
     remove(): void;
@@ -348,7 +349,7 @@ declare namespace ServerEvents {
       result: ItemLike,
       pattern: string[],
       keys: Record<string, ItemLike>,
-    ): void;
+    ): Recipe;
     shapeless(result: ItemLike, ingredients: ItemLike[]): void;
     remove(filter: RecipeFilter): void;
     custom(recipe: Object): void;
@@ -378,6 +379,7 @@ declare class Item {
 
   public static of(id: string, count?: number): Item;
   public static getEmpty(): Item;
+  public isEmpty(): boolean;
   public withChance(chance: number): Item;
   public withCount(count: number): Item;
 }
@@ -389,6 +391,8 @@ declare class Fluid {
 declare class Ingredient {
   public static all: Ingredient;
   public static of(item: ItemLike): Ingredient;
+  public testItem(item: Item): boolean;
+  public getItemIds(): { toArray(): string[] };
 }
 
 declare const Java: {

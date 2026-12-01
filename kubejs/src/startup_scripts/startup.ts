@@ -62,7 +62,7 @@ global.REMOVALS = {
     "modular_accumulator",
     "capacitor",
   ],
-  createdieselgenerators: ["burner"],
+  createdieselgenerators: ["burner", "hammer"],
   immersiveengineering: ["alloybrick", "thermoelectric_generator", "dynamo"],
   cyclic: [
     "crusher",

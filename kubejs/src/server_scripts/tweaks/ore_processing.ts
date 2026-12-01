@@ -1,10 +1,11 @@
-const SMELTING_METALS = [
+const METALS = [
   "iron",
   "copper",
   "gold",
   "netherite",
   "bronze",
   "refined_obsidian",
+  "refined_glowstone",
   "osmium",
   "tin",
   "iesnium",
@@ -12,6 +13,7 @@ const SMELTING_METALS = [
   "zinc",
   "brass",
   "titanium",
+  "cast_iron",
   "lithium",
   "hop_graphite",
   "aluminum",
@@ -33,11 +35,15 @@ const SMELTING_METALS = [
   "end_steel",
   "obdurium",
   "tungsten",
+  "martian_steel",
+  "elementium",
+  "manasteel",
+  "terrasteel",
 ];
 const SMELTING_OUTPUT_CATEGORIES = ["ingots", "storage_blocks"];
 
 ServerEvents.recipes((e) => {
-  for (const metal of SMELTING_METALS) {
+  for (const metal of METALS) {
     e.remove({
       id: `immersiveengineering:crafting/raw_hammercrushing_${metal}`,
     });

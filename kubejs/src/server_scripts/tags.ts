@@ -3,6 +3,9 @@ ServerEvents.tags("item", (e) => {
 
   e.add("forge:coal_coke", "tfmg:coal_coke");
 
+  e.add("forge:plates/rubber", "rubberworks:rubber_sheet");
+  e.add("forge:plates", "rubberworks:rubber_sheet");
+
   e.removeAll("apotheosis:boon_drops");
 });
 
